@@ -18,6 +18,6 @@ For example we have 100 blocks with 100 elements and we want to get element with
 So we have 2 models of getting index at this moment:  
 1. Linear search(simple iterating) for actions which can change array(for example `Insert` or `RemoveAt`)  
 2. Some kind of binary search for actions which can't change array(for example `this[]`)  
-Linear search is easy to understand, but how work is Bindary search?  
+Linear search is easy to understand, but how does Binary search work? 
 In first we get information about all blocks: start common index and count and cache it in BlockStructure object. Then we try to find block which contai index with [Binary search](http://en.wikipedia.org/wiki/Binary_search_algorithm) logic.  
 We calculate information about blocks only if we need to do it at this moment. For example we add 100 elements and get element with 10 index. So program cache block structure only 1 time of getting element with specified index.
