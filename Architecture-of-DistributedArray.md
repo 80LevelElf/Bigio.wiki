@@ -5,7 +5,7 @@ Each block can be empty or has elements. Size of block can't be bigger than MaxB
 The main idea of this architecture - if you want to insert or remove some element in fact DistributedArray work with only one block.  
 For example we have int array(`DistributedArray<int>`) consist of specified blocks`{start element - last element}`:  
 `{0...1023}, {1024...2047}, {2048...3071}`  
-So if you want to delete element with 100 index program do this:  
+So if you want to delete element with 100 index program you should do this:  
 1. Find index of block which contain element with specified index.  
 2. Delete element from this block.  
 After all you get this array:  
