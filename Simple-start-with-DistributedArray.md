@@ -2,7 +2,7 @@ DistributedArray is a container which can contain different elements. It has Lis
 
 ### Create new instance of DistributedArray.
 You can do it this way: `var array = new DistributedArray<int>();`
-Now you create array which can contains int values.\\//
+Now you create array which can contains int values.  
 Some text
 
 ### Add some elements
