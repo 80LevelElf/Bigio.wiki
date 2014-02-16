@@ -10,7 +10,7 @@ So if you want to delete element with 100 index program you should do this:
 2. Delete element from this block.  
 After all you will get this array:  
 `{0...1022}, {1024...2047}, {2048...3071}`  
-The same hapann with block if you want to add or insert new element: program try to do it and if block will have size more than MaxBlockSize, it will be divided into 2 blocks.
+The same hapanns with block if you want to add or insert new element: program try to do it and if block has size more than MaxBlockSize, it will be divided into 2 blocks.
 
 ### Indexig
 The main problem of this architecture is indexing.  
