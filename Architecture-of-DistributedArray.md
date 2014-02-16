@@ -14,7 +14,7 @@ The same hapanns with block if you want to add or insert new element: program tr
 
 ### Indexig
 The main problem of this architecture is indexing.  
-For example we have 100 blocks with 100 element and we want to get element with 1234 index. It is in the 12 block - we can calculate it easy(1234 / CountOfBlocks). But, after it we remove this element. So now we have 99 blocks with 100 elements and one block with 99 elements. And we can't find specified index without iterating blocks. But it is too slowly for ever getting index.  
+For example we have 100 blocks with 100 elements and we want to get element with 1234 index. It is in the 12 block - we can calculate it easy(1234 / CountOfBlocks). But, after it we remove this element. So now we have 99 blocks with 100 elements and one block with 99 elements. And we can't find specified index without iterating blocks. But it is too slowly for ever getting index.  
 So we have 2 models of getting index at this moment:  
 1. Linear search(simple iterating) for actions which can change array(for example `Insert` or `RemoveAt`)  
 2. Some kind of binary search for actions which can't change array(for example `this[]`)  
