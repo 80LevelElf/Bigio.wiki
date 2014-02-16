@@ -1,4 +1,4 @@
-It is very easy:
+It is very easy:  
 1. At first you must get code of BigDataCollection project.  
 You can download zip file with project or get it throught GIT:   
 `git clone https://github.com/80LevelElf/BigDataCollection.git`  
