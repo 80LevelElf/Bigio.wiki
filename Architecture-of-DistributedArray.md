@@ -1,8 +1,7 @@
 ### Main idea
 DistributedArray is shell of collection of arrays(Blocks):    
 ![](http://s5.hostingkartinok.com/uploads/images/2014/02/c4d05805326e3dc8ea661bea8a05b18b.jpg)  
-Each block can be empty or has elements. Size of block can't be bigger than MaxBlockSize. In default case when you create new block, it has DefaultBlockSize capacity (it can containt DefaultBlockSize elements without expanding):  
-![](http://s7.hostingkartinok.com/uploads/images/2014/02/35f6f7a1ccb5bb0dd1d45fbfcdad3b22.jpg)
+Each block can be empty or has elements. Size of block can't be bigger than MaxBlockSize. In default case when you create new block, it has DefaultBlockSize capacity (it can containt DefaultBlockSize elements without expanding).  
 The main idea of this architecture - if you want to insert ot remove some element in fact DistributedArray work with only one block.  
 For example we have int array(DistributedArray<int>) consist of specified blocks(start element - last element):  
 `{0...1023}, {1024...2047}, {2048...3071}`  
@@ -14,4 +13,11 @@ After all you get this array:
 The same hapann with block if you want to add or insert new element: program try to do it and if block will have size more than MaxBlockSize, it will be divide into 2 blocks.
 
 ### Indexig
-
+The main problem of this architecture is indexing.  
+For example we have 100 blocks with 100 element and we want to get element with 1234 index. It is in the 12 block - we can calculate it easy(1234 / CountOfBlocks). But, after it we remove this element. So now we have 99 blocks with 100 elements and one block with 99 elements. And we can't find specified index without iterating blocks. But it is too slowly for ever getting index.  
+So we have 2 models of getting index at this moment:  
+1. Linear search(simple iterating) for actions which can change array(for example `Insert` or `RemoveAt`)  
+2. Some kind of binary search for actions which can't change array(for example `this[]`)  
+Linear search is easy to understund, but how work is Bindary search?  
+In first we get information about all blocks: start common index and count and cache it in BlockStructure object. Then we try to find block which contai index with [Binary search](http://en.wikipedia.org/wiki/Binary_search_algorithm) logic.  
+We calculate information about blocks only if we need to do it at this moment. For example we add 100 elements and get element with 10 index. So program cache block structure only 1 time of getting element with specified index.
