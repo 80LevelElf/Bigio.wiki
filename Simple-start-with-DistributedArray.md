@@ -17,17 +17,17 @@ Also you can use this style of code because DistributedArray implement IEnumerab
 ### Remove something
 As in List you can remove something use `Remove` or `RemoveAt` functions.
 For example:  
-`var array = new DistributedArray<int> { 0, 1, 1, 2, 3, 3 };  
-array.Remove(1); //Remove first 1 element  
-array.RemoveAt(array.Count - 1); // Remove last elements - unnecessary 3 element  `
+`var array = new DistributedArray<int> { 0, 1, 1, 2, 3, 3 };`  
+`array.Remove(1); //Remove first 1 element`  
+`array.RemoveAt(array.Count - 1); // Remove last elements - unnecessary 3 element`  
 
 ### Find something
 You can find something in DistributedArray using this functions: `IndexOf/LastIndexOf`, `Find/FindLast`, `FindIndex/FindLastIndex` and `FindAll`.  
 For example:  
-`            var array = new DistributedArray<int> { 0, 1, 1, 2};  
-            array.IndexOf(1); //1  
-            array.LastIndexOf(1); // 2  
-            array.Find(item => item == 1); // return first 1 element  
-            array.FindLast(item => item == 1); // return last 1 element  
-            array.FindIndex(item => item == 1); //1  
-            array.FindLastIndex(item => item == 1); //2  `
+`var array = new DistributedArray<int> { 0, 1, 1, 2};`  
+`array.IndexOf(1); //1`  
+`array.LastIndexOf(1); // 2`  
+`array.Find(item => item == 1); // return first 1 element`  
+`array.FindLast(item => item == 1); // return last 1 element`  
+`array.FindIndex(item => item == 1); //1`  
+`array.FindLastIndex(item => item == 1); //2`  
