@@ -31,3 +31,5 @@ For example:
 `array.FindLast(item => item == 1); // return last 1 element`  
 `array.FindIndex(item => item == 1); //1`  
 `array.FindLastIndex(item => item == 1); //2`  
+
+### To get more information - read [Collections](http://msdn.microsoft.com/en-us/library/ybcx56wz.aspx)
