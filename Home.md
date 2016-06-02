@@ -9,8 +9,10 @@ Standard List<T> and LinkedList<T> is great choice for the most of cases, but th
 There is no nuget-package of Bigio library at this moment, because it still in active development.<br />
 If you want to use it you have to clone repository:<br />
 Just copy-past that in git client: `git clone https://github.com/80LevelElf/Bigio.git`<br />
+Or download [zip file](https://github.com/80LevelElf/Bigio/zipball/master) with repository
 Then open downloaded folder, move to 'bin' folder and copy 'Bigio.dll' file to your project working directory.<br />
 Then just [specify reference](https://msdn.microsoft.com/en-us/library/wkze6zky.aspx) to Bigio.dll from needed projects.
+
 
 ### Structure of Bigio
 At this moment Bigio consist of this main parts: <br />
