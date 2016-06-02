@@ -24,12 +24,10 @@ All Bigio collections use familiar API and interfaces to make work with it easy.
 API of 'BigList' quite simular to system 'List' API, for example: <br />
 
 Insert million elements to random positions:
-`
-var list = new BigArray<int>();
-Random _random = new Random();
+`var list = new BigArray<int>();`
+`Random _random = new Random();`
 
-for (int i = 0; i < 1000000; i++)
-    {
-       list.Insert(_random.Next(list.Count), i);
-}
-`
+`for (int i = 0; i < 1000000; i++)`
+    `{`
+       `list.Insert(_random.Next(list.Count), i);`
+`}`
