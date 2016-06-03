@@ -169,7 +169,7 @@ BinarySearch(item, 0, collectionLength)
 | 10000      | 73    | 107        | 5              |
 | 100000     | 908   | 1197       | 71             |
 
-Foreach throught full collection
+Foreach through full collection
 
 | Iterations | Bigio | Wintellect | Microsoft List |
 |------------|-------|------------|----------------|
@@ -177,7 +177,7 @@ Foreach throught full collection
 | 5          | 810   | 1508       | 276            |
 | 10         | 2701  | 4593       | 1141           |
 
-For throught full collection
+For through full collection
 
 | Iterations | Bigio | Wintellect | Microsoft List |
 |------------|-------|------------|----------------|
